@@ -1,0 +1,23 @@
+# BRF Sherpa (Sherpa No7 AB)
+
+> BRF Sherpa är ett system för lagefterlevnad och förvaltning för styrelser i svenska bostadsrättsföreningar, från Sherpa No7 AB (org.nr 559327-9655), Göteborg. Årshjul med lagkrav, sökbara dokument med källhänvisning, ekonomi, Sherpa Protokoll och en medlemsapp med lägenhetens historik. Målet är hög medlemsnöjdhet och trygghet när medlemmarna bor, köper och säljer.
+
+## Produkt
+- [Funktioner](https://sherpano7.se/funktioner/)
+- [Sherpa Protokoll](https://sherpano7.se/funktioner/sherpa-protokoll/)
+- [Så fungerar det](https://sherpano7.se/sa-fungerar-det/)
+- [Medlemsappen: lägenhetens historik](https://sherpano7.se/medlemsappen/)
+- [Sherpa Local: tjänster till fastigheten för styrelse och medlemmar](https://sherpano7.se/sherpa-local/)
+
+## Kunskapsbank för BRF-styrelser och medlemmar
+- [När ska kallelsen till föreningsstämman skickas?](https://sherpano7.se/kunskapsbank/guider/kallelse-till-foreningsstamma/)
+- [När måste årsredovisningen i en BRF vara klar?](https://sherpano7.se/kunskapsbank/guider/arsredovisning-tidsplan/)
+- [Hur lämnar man över när ledamöter slutar i styrelsen?](https://sherpano7.se/kunskapsbank/guider/overlamning-ny-styrelse/)
+- [Behöver jag styrelsens godkännande för att renovera min bostadsrätt?](https://sherpano7.se/kunskapsbank/guider/renovera-bostadsratt-styrelsens-godkannande/)
+- [Vad händer med lägenhetens historik, nycklar och koder när en bostadsrätt säljs?](https://sherpano7.se/kunskapsbank/guider/salja-bostadsratt-lagenhetens-historik/)
+- [Frågor och svar om BRF Sherpa](https://sherpano7.se/kunskapsbank/fragor-och-svar/)
+- [Ordlista](https://sherpano7.se/kunskapsbank/ordlista/)
+
+## Om oss
+- [Om Sherpa No7](https://sherpano7.se/om-oss/)
+- [Kontakt](https://sherpano7.se/kontakt/)
